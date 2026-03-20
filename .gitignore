@@ -1,0 +1,7 @@
+text8
+wordsim353/
+word2vec_trained.npz
+gensim_word2vec*
+our_losses.npy
+__pycache__/
+*.pyc
